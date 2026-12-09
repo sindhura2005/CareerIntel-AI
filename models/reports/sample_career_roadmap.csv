@@ -1,0 +1,13 @@
+learning_order,skill,learning_stage,personal_demand,market_demand,priority_score,evidence_sources
+1,java,Foundation,12.0,,12.0,1
+2,manual testing,Core,10.0,,10.0,1
+3,aws,Advanced,10.0,,10.0,1
+4,artificial intelligence,Role-Specific / Review,,69.41,69.41,1
+5,bilingual,Role-Specific / Review,,63.53,63.53,1
+6,english,Role-Specific / Review,,63.53,63.53,1
+7,research,Role-Specific / Review,,63.53,63.53,1
+8,training,Role-Specific / Review,,61.18,61.18,1
+9,bengali,Role-Specific / Review,,42.35,42.35,1
+10,languages,Role-Specific / Review,,14.12,14.12,1
+11,c++,Role-Specific / Review,12.0,,12.0,1
+12,translation,Role-Specific / Review,,10.59,10.59,1

@@ -1,0 +1,351 @@
+{
+    "minimum_group_records": 10,
+    "global_salary_median": 13.0,
+    "category_experience_statistics": [
+        {
+            "job_category": "AI & Machine Learning",
+            "experience_level": "Entry Level",
+            "records": 16,
+            "median_salary": 15.0
+        },
+        {
+            "job_category": "AI & Machine Learning",
+            "experience_level": "Fresher Eligible",
+            "records": 6,
+            "median_salary": 7.75
+        },
+        {
+            "job_category": "AI & Machine Learning",
+            "experience_level": "Highly Experienced",
+            "records": 2,
+            "median_salary": 43.75
+        },
+        {
+            "job_category": "AI & Machine Learning",
+            "experience_level": "Mid Level",
+            "records": 44,
+            "median_salary": 15.0
+        },
+        {
+            "job_category": "AI & Machine Learning",
+            "experience_level": "Senior Level",
+            "records": 40,
+            "median_salary": 27.5
+        },
+        {
+            "job_category": "Cloud & DevOps",
+            "experience_level": "Entry Level",
+            "records": 13,
+            "median_salary": 7.8
+        },
+        {
+            "job_category": "Cloud & DevOps",
+            "experience_level": "Fresher Eligible",
+            "records": 1,
+            "median_salary": 5.0
+        },
+        {
+            "job_category": "Cloud & DevOps",
+            "experience_level": "Highly Experienced",
+            "records": 4,
+            "median_salary": 35.625
+        },
+        {
+            "job_category": "Cloud & DevOps",
+            "experience_level": "Mid Level",
+            "records": 68,
+            "median_salary": 12.0
+        },
+        {
+            "job_category": "Cloud & DevOps",
+            "experience_level": "Senior Level",
+            "records": 48,
+            "median_salary": 22.5
+        },
+        {
+            "job_category": "Cybersecurity",
+            "experience_level": "Entry Level",
+            "records": 16,
+            "median_salary": 5.0625
+        },
+        {
+            "job_category": "Cybersecurity",
+            "experience_level": "Fresher Eligible",
+            "records": 5,
+            "median_salary": 3.125
+        },
+        {
+            "job_category": "Cybersecurity",
+            "experience_level": "Highly Experienced",
+            "records": 2,
+            "median_salary": 47.5
+        },
+        {
+            "job_category": "Cybersecurity",
+            "experience_level": "Mid Level",
+            "records": 15,
+            "median_salary": 11.0
+        },
+        {
+            "job_category": "Cybersecurity",
+            "experience_level": "Senior Level",
+            "records": 15,
+            "median_salary": 15.0
+        },
+        {
+            "job_category": "Data Analytics & BI",
+            "experience_level": "Entry Level",
+            "records": 63,
+            "median_salary": 3.25
+        },
+        {
+            "job_category": "Data Analytics & BI",
+            "experience_level": "Fresher Eligible",
+            "records": 2,
+            "median_salary": 5.9375
+        },
+        {
+            "job_category": "Data Analytics & BI",
+            "experience_level": "Mid Level",
+            "records": 49,
+            "median_salary": 8.5
+        },
+        {
+            "job_category": "Data Analytics & BI",
+            "experience_level": "Senior Level",
+            "records": 18,
+            "median_salary": 18.0
+        },
+        {
+            "job_category": "Data Engineering",
+            "experience_level": "Entry Level",
+            "records": 7,
+            "median_salary": 9.0
+        },
+        {
+            "job_category": "Data Engineering",
+            "experience_level": "Fresher Eligible",
+            "records": 1,
+            "median_salary": 27.5
+        },
+        {
+            "job_category": "Data Engineering",
+            "experience_level": "Highly Experienced",
+            "records": 1,
+            "median_salary": 24.0
+        },
+        {
+            "job_category": "Data Engineering",
+            "experience_level": "Mid Level",
+            "records": 118,
+            "median_salary": 17.75
+        },
+        {
+            "job_category": "Data Engineering",
+            "experience_level": "Senior Level",
+            "records": 111,
+            "median_salary": 20.0
+        },
+        {
+            "job_category": "Database Administration",
+            "experience_level": "Entry Level",
+            "records": 6,
+            "median_salary": 3.75
+        },
+        {
+            "job_category": "Database Administration",
+            "experience_level": "Fresher Eligible",
+            "records": 1,
+            "median_salary": 1.1
+        },
+        {
+            "job_category": "Database Administration",
+            "experience_level": "Highly Experienced",
+            "records": 2,
+            "median_salary": 19.5
+        },
+        {
+            "job_category": "Database Administration",
+            "experience_level": "Mid Level",
+            "records": 23,
+            "median_salary": 10.0
+        },
+        {
+            "job_category": "Database Administration",
+            "experience_level": "Senior Level",
+            "records": 10,
+            "median_salary": 20.375
+        },
+        {
+            "job_category": "ERP & Enterprise Applications",
+            "experience_level": "Entry Level",
+            "records": 94,
+            "median_salary": 3.625
+        },
+        {
+            "job_category": "ERP & Enterprise Applications",
+            "experience_level": "Fresher Eligible",
+            "records": 2,
+            "median_salary": 3.21
+        },
+        {
+            "job_category": "ERP & Enterprise Applications",
+            "experience_level": "Highly Experienced",
+            "records": 11,
+            "median_salary": 33.75
+        },
+        {
+            "job_category": "ERP & Enterprise Applications",
+            "experience_level": "Mid Level",
+            "records": 121,
+            "median_salary": 15.0
+        },
+        {
+            "job_category": "ERP & Enterprise Applications",
+            "experience_level": "Senior Level",
+            "records": 95,
+            "median_salary": 22.5
+        },
+        {
+            "job_category": "IT Support & Networking",
+            "experience_level": "Entry Level",
+            "records": 111,
+            "median_salary": 3.375
+        },
+        {
+            "job_category": "IT Support & Networking",
+            "experience_level": "Fresher Eligible",
+            "records": 52,
+            "median_salary": 3.1875
+        },
+        {
+            "job_category": "IT Support & Networking",
+            "experience_level": "Highly Experienced",
+            "records": 2,
+            "median_salary": 14.625
+        },
+        {
+            "job_category": "IT Support & Networking",
+            "experience_level": "Mid Level",
+            "records": 44,
+            "median_salary": 6.5
+        },
+        {
+            "job_category": "IT Support & Networking",
+            "experience_level": "Senior Level",
+            "records": 23,
+            "median_salary": 15.0
+        },
+        {
+            "job_category": "Software Development",
+            "experience_level": "Entry Level",
+            "records": 51,
+            "median_salary": 5.0
+        },
+        {
+            "job_category": "Software Development",
+            "experience_level": "Fresher Eligible",
+            "records": 24,
+            "median_salary": 3.55
+        },
+        {
+            "job_category": "Software Development",
+            "experience_level": "Highly Experienced",
+            "records": 2,
+            "median_salary": 31.25
+        },
+        {
+            "job_category": "Software Development",
+            "experience_level": "Mid Level",
+            "records": 187,
+            "median_salary": 12.5
+        },
+        {
+            "job_category": "Software Development",
+            "experience_level": "Senior Level",
+            "records": 135,
+            "median_salary": 20.25
+        },
+        {
+            "job_category": "Software Testing & QA",
+            "experience_level": "Entry Level",
+            "records": 24,
+            "median_salary": 6.875
+        },
+        {
+            "job_category": "Software Testing & QA",
+            "experience_level": "Fresher Eligible",
+            "records": 7,
+            "median_salary": 3.5
+        },
+        {
+            "job_category": "Software Testing & QA",
+            "experience_level": "Mid Level",
+            "records": 72,
+            "median_salary": 10.25
+        },
+        {
+            "job_category": "Software Testing & QA",
+            "experience_level": "Senior Level",
+            "records": 30,
+            "median_salary": 20.0
+        },
+        {
+            "job_category": "Web & Mobile Development",
+            "experience_level": "Entry Level",
+            "records": 83,
+            "median_salary": 3.75
+        },
+        {
+            "job_category": "Web & Mobile Development",
+            "experience_level": "Fresher Eligible",
+            "records": 32,
+            "median_salary": 2.625
+        },
+        {
+            "job_category": "Web & Mobile Development",
+            "experience_level": "Highly Experienced",
+            "records": 8,
+            "median_salary": 36.25
+        },
+        {
+            "job_category": "Web & Mobile Development",
+            "experience_level": "Mid Level",
+            "records": 186,
+            "median_salary": 13.0
+        },
+        {
+            "job_category": "Web & Mobile Development",
+            "experience_level": "Senior Level",
+            "records": 187,
+            "median_salary": 18.75
+        }
+    ],
+    "experience_statistics": [
+        {
+            "experience_level": "Entry Level",
+            "records": 484,
+            "median_salary": 3.625
+        },
+        {
+            "experience_level": "Fresher Eligible",
+            "records": 133,
+            "median_salary": 3.25
+        },
+        {
+            "experience_level": "Highly Experienced",
+            "records": 34,
+            "median_salary": 34.375
+        },
+        {
+            "experience_level": "Mid Level",
+            "records": 927,
+            "median_salary": 13.0
+        },
+        {
+            "experience_level": "Senior Level",
+            "records": 712,
+            "median_salary": 20.0
+        }
+    ]
+}

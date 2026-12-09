@@ -1,4 +1,3 @@
-
 # Virtual environments
 venv/
 .venv/
@@ -10,7 +9,8 @@ __pycache__/
 *.pyo
 *.pyd
 
-# Jupyter temporary files
+# Jupyter notebooks and checkpoints
+*.ipynb
 .ipynb_checkpoints/
 
 # Environment variables and credentials
@@ -39,12 +39,8 @@ data/processed/cleaned_job_market.csv
 data/processed/technical_jobs.csv
 data/processed/salary_model_data.csv
 
-# Temporarily exclude data and model artifacts
-# until redistribution permissions are verified
-data/processed/
-models/
+# Power BI files
 *.pbix
-*.ipynb
 
 # Temporary files and logs
 *.log

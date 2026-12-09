@@ -1,0 +1,6 @@
+profile,expected_category,recommendations,relevant_recommendations,precision_at_10,recall_at_10,hit_at_10
+AI/ML Engineer,AI & Machine Learning,10,10,1.0,0.008071,1
+Data Analyst,Data Analytics & BI,10,10,1.0,0.015106,1
+Software Developer,Software Development,10,9,0.9,0.00109,1
+Cloud Engineer,Cloud & DevOps,10,8,0.8,0.006226,1
+Software Tester,Software Testing & QA,10,10,1.0,0.008177,1

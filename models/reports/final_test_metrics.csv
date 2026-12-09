@@ -1,0 +1,8 @@
+Metric,Value
+Selected Model,XGBoost
+Test Records,491
+Test MAE (LPA),4.4154
+Test RMSE (LPA),6.6183
+Test R2 Score,0.5511
+Baseline MAE (LPA),8.0119
+Improvement over Baseline (%),44.89

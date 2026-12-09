@@ -1,0 +1,4 @@
+Profile,Predicted Salary (LPA),Estimated Lower Range (LPA),Estimated Upper Range (LPA),Model
+Fresher AI/ML Engineer,7.24,0.0,16.62,XGBoost
+Entry-Level Data Analyst,4.5,0.0,13.88,XGBoost
+Experienced Software Developer,12.06,2.67,21.45,XGBoost
