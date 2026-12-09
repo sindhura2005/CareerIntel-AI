@@ -38,7 +38,15 @@ apply_global_style()
 st.html("""
 <style>
 
+/* Keep the homepage brand clear of the fixed Streamlit header. */
+[data-testid="stMainBlockContainer"] {
+    padding-top: 4.5rem !important;
+}
+
 .ci-brand {
+    line-height: 1.4;
+    padding-top: 8px;
+    overflow: visible;
     font-size: 28px;
     font-weight: 800;
     color: #C4B5FD;
@@ -46,6 +54,7 @@ st.html("""
 }
 
 .ci-brand-caption {
+    line-height: 1.5;
     color: #94A3B8;
     font-size: 13px;
     margin-bottom: 20px;
@@ -105,6 +114,9 @@ st.html("""
 }
 
 @media (max-width: 768px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 4.5rem !important;
+    }
     .ci-workflow {
         min-height: auto;
     }
