@@ -292,3 +292,14 @@ GitHub: https://github.com/sindhura2005
 ---
 
 CareerIntel AI | Data-Driven Career Intelligence
+## Dataset Attribution and License
+
+This project uses the Indian Job Market Dataset 2025
+by Shivam Shrivastava, available on Kaggle under
+the CC BY-NC-SA 4.0 license.
+
+CareerIntel AI is intended for educational and
+noncommercial portfolio purposes.
+
+See [DATA_LICENSE.md](DATA_LICENSE.md) for full
+dataset attribution, modifications, and license terms.
