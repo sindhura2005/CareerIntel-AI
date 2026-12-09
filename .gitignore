@@ -51,3 +51,5 @@ data/processed/salary_model_data.csv
 build/
 dist/
 *.egg-info/
+# Exploratory data analysis outputs
+data/processed/eda/
