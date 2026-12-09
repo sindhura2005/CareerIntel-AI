@@ -1,0 +1,57 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Raw datasets
+data/raw/
+
+# Original oversized dataset
+data/processed/cleaned_job_market.csv
+
+# Development-only datasets
+data/processed/technical_jobs.csv
+data/processed/salary_model_data.csv
+
+# Temporarily exclude data and model artifacts
+# until redistribution permissions are verified
+data/processed/
+models/
+*.pbix
+*.ipynb
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+
+# Build and distribution files
+build/
+dist/
+*.egg-info/
